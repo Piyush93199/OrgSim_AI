@@ -1,0 +1,124 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+# Legacy implementations and backups
+archive/
+backups/
+backup_*/
+orgsim_*_backup_*/
+*.bak
+# Temporary installation scripts
+install_orgsim_*.py
+remove_orgsim_*.py
+# Generated reports and test outputs
+OrgSim_Report_Data/
+OrgSim_Report_Data.zip
+test_results/
+generated_assets/
+*.log
+# Local model preferences
+orgsim_model.json
+# Credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+# Database backups
+*.dump
+*.backup
+# Compressed archives
+*.zip
+*.rar
+*.7z
+# IDE files
+.vscode/
+.idea/
+# Operating system files
+Thumbs.db
+.DS_Store
+desktop.ini
+# Model weights
+*.pt
+*.pth
+*.gguf
+*.safetensors
+# OrgSim AI local files
+/venv/
+/.venv/
+/archive/
+/OrgSim_Report_Data/
+/OrgSim_Report_Data.zip
+/test_results/
+/Test_Cases.docx
+/orgsim_model.json
+# Development backups
+*.backup_*
+*_backup_*.py
+# Generated files
+# Generated academic files
+/generated_assets/
+# Logs and database backups
+# Archives
+
+# Local environments
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Backups and legacy files
+archive/
+backups/
+backup_*/
+*.bak
+*.backup_*
+*_backup_*.py
+install_orgsim_*.py
+remove_orgsim_*.py
+
+# Generated results
+/OrgSim_Report_Data/
+/OrgSim_Report_Data.zip
+/Test_Cases.docx
+/test_results/
+/orgsim_model.json
+*.log
+*.tmp
+*.zip
+*.rar
+*.7z
+*.dump
+*.backup
+
+# Model weights
+*.pt
+*.pth
+*.gguf
+*.safetensors
+
+# Editor and operating system files
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store

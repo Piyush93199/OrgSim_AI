@@ -1,0 +1,6 @@
+ollama
+streamlit
+psycopg2-binary
+python-dotenv
+pandas
+openpyxl
